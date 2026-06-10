@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Cement & Sariya | Aditya Traders, Jashpur
+</title>
+  <meta name="description" content="Browse Aditya Traders' full range of building materials: UltraTech cement, Super cement, Weather Plus cement, MSP TMT bars, 8mm, 10mm, 12mm sariya." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.adityatraders.in/products.html" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo-wrap" aria-label="Aditya Traders Home">
+          <img src="logo.png" alt="Aditya Traders Logo" class="logo-img"
+               onerror="this.style.display='none'" />
+          <div class="logo-text-wrap">
+            <span class="logo-name">Aditya Traders</span>
+            <span class="logo-sub">Building Materials</span>
+          </div>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-menu" class="nav-menu" role="navigation">
+          <a href="index.html"    class="nav-link"        data-i18n="nav_home">Home</a>
+          <a href="about.html"    class="nav-link"         data-i18n="nav_about">About</a>
+          <a href="products.html" class="nav-link active"  data-i18n="nav_products">Products</a>
+          <a href="contact.html"  class="nav-link"         data-i18n="nav_contact">Contact</a>
+          <button class="lang-toggle-btn" id="lang-toggle-btn"
+                  onclick="toggleLanguage()" data-i18n="lang_btn">हिंदी</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       PAGE HERO
+       ══════════════════════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <span class="eyebrow" data-i18n="prod_page_eyebrow">Catalogue</span>
+      <h1 data-i18n="prod_page_heading">Our Product Range</h1>
+      <p   data-i18n="prod_page_sub">Authentic building materials sourced directly from top manufacturers.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       PRODUCTS — FILTER + GRID
+       Products are rendered dynamically by main.js from products.js
+       ══════════════════════════════════════════════════════ -->
+  <section class="section-pad" style="background: var(--off-white);">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" role="group" aria-label="Filter products by category">
+        <button class="filter-btn active" data-filter="all"    data-i18n="filter_all">All Products</button>
+        <button class="filter-btn"        data-filter="cement" data-i18n="filter_cement">Cement</button>
+        <button class="filter-btn"        data-filter="sariya" data-i18n="filter_sariya">Steel Bars (Sariya)</button>
+      </div>
+
+      <!-- Product Grid — filled by main.js -->
+      <div class="products-grid" id="all-products-grid" aria-live="polite">
+        <!-- Cards rendered dynamically from products.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="logo.png" alt="Aditya Traders" class="logo-img" onerror="this.style.display='none'" />
+            <div class="logo-text-wrap">
+              <span class="logo-name">Aditya Traders</span>
+              <span class="logo-sub">Building Materials</span>
+            </div>
+          </div>
+          <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for quality building materials in Jashpur
+.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_links">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"    data-i18n="nav_home">Home</a></li>
+            <li><a href="about.html"    data-i18n="nav_about">About</a></li>
+            <li><a href="products.html" data-i18n="nav_products">Products</a></li>
+            <li><a href="contact.html"  data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact">Contact Info</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item"><span>📞</span><a href="tel:9300525508">9300525508</a></div>
+            <div class="footer-contact-item"><span>✉️</span><a href="mailto:shekharsingh612@gmail.com">shekharsingh612@gmail.com</a></div>
+            <div class="footer-contact-item"><span>📍</span><span data-i18n="address_text">Aditya Traders, Jashpur
+, CG — 492001</span></div>
+            <div class="footer-contact-item"><span>🕐</span><span data-i18n="hours_text">Mon – Sat: 8:00 AM – 8:00 PM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container"><p data-i18n="footer_copy">© 2024 Aditya Traders. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919300525508" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.057 24l6.304-1.654A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 0 1-5.012-1.374l-.36-.214-3.732.979.997-3.648-.235-.374A9.795 9.795 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+  </a>
+
+  <script src="en.js"></script>
+  <script src="hi.js"></script>
+  <script src="products.js"></script>
+  <script src="language.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

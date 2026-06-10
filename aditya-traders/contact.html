@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Aditya Traders, Jashpur
+ | 9300525508</title>
+  <meta name="description" content="Contact Aditya Traders for cement, sariya, and building material enquiries. Call 9300525508 or email shekharsingh612@gmail.com. Located in Jashpur
+, Chhattisgarh." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.adityatraders.in/contact.html" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo-wrap" aria-label="Aditya Traders Home">
+          <img src="logo.png" alt="Aditya Traders Logo" class="logo-img"
+               onerror="this.style.display='none'" />
+          <div class="logo-text-wrap">
+            <span class="logo-name">Aditya Traders</span>
+            <span class="logo-sub">Building Materials</span>
+          </div>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-menu" class="nav-menu" role="navigation">
+          <a href="index.html"    class="nav-link"        data-i18n="nav_home">Home</a>
+          <a href="about.html"    class="nav-link"         data-i18n="nav_about">About</a>
+          <a href="products.html" class="nav-link"         data-i18n="nav_products">Products</a>
+          <a href="contact.html"  class="nav-link active"  data-i18n="nav_contact">Contact</a>
+          <button class="lang-toggle-btn" id="lang-toggle-btn"
+                  onclick="toggleLanguage()" data-i18n="lang_btn">हिंदी</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       PAGE HERO
+       ══════════════════════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <span class="eyebrow" data-i18n="contact_eyebrow">Get in Touch</span>
+      <h1 data-i18n="contact_heading">We're Here to Help</h1>
+      <p   data-i18n="contact_sub">Have a question about a product, need a quote, or want to place an order? Reach out — we respond fast.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT SECTION — INFO + FORM
+       ══════════════════════════════════════════════════════ -->
+  <section class="section-pad" style="background: var(--off-white);">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Contact Info Cards
+             HOW TO UPDATE CONTACT DETAILS:
+               Change the href="tel:..." and href="mailto:..." values,
+               and the visible text inside the <a> tags. -->
+        <div class="contact-info">
+
+          <div class="info-card reveal">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4 data-i18n="info_phone">Phone</h4>
+              <!-- ↓ Change phone here -->
+              <p><a href="tel:9300525508">9300525508</a></p>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h4 data-i18n="info_email">Email</h4>
+              <!-- ↓ Change email here -->
+              <p><a href="mailto:shekharsingh612@gmail.com">shekharsingh612@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4 data-i18n="info_address">Address</h4>
+              <!-- ↓ Change address here -->
+              <p data-i18n="address_text">Aditya Traders, Jashpur
+, Chhattisgarh — 492001</p>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4 data-i18n="info_hours">Business Hours</h4>
+              <p data-i18n="hours_text">Mon – Sat: 8:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+
+          <!-- WhatsApp Direct Link -->
+          <a href="https://wa.me/919300525508?text=Hello%20Aditya%20Traders%2C%20I%20need%20information%20about%20your%20products."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-primary reveal"
+             style="justify-content:center; margin-top:.5rem;">
+            💬 &nbsp; WhatsApp Us
+          </a>
+        </div>
+
+        <!-- RIGHT: Contact Form -->
+        <div class="contact-form-wrap reveal">
+          <div class="form-success" id="form-success" role="alert" data-i18n="form_success">
+            Thank you! We'll get back to you within 24 hours.
+          </div>
+
+          <!-- NOTE: This form collects data in-browser only.
+               To make it submit to email, integrate a service like:
+               - Formspree (formspree.io) — free tier available
+               - Netlify Forms (if hosting on Netlify)
+               - EmailJS (emailjs.com)
+               Replace the <form> action attribute accordingly. -->
+          <form id="contact-form" novalidate>
+
+            <div class="form-group">
+              <label for="f-name" data-i18n="form_name">Your Name</label>
+              <input type="text" id="f-name" name="name"
+                     data-i18n-placeholder="form_name"
+                     placeholder="Your Name"
+                     required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="f-phone" data-i18n="form_phone">Phone Number</label>
+              <input type="tel" id="f-phone" name="phone"
+                     data-i18n-placeholder="form_phone"
+                     placeholder="Phone Number"
+                     required autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <label for="f-email" data-i18n="form_email">Email Address</label>
+              <input type="email" id="f-email" name="email"
+                     data-i18n-placeholder="form_email"
+                     placeholder="Email Address"
+                     autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="f-message" data-i18n="form_message">Your Message</label>
+              <textarea id="f-message" name="message"
+                        data-i18n-placeholder="form_message"
+                        placeholder="Your Message"
+                        required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              <span data-i18n="form_submit">Send Message</span>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       GOOGLE MAP EMBED
+       HOW TO CHANGE MAP LOCATION:
+         1. Go to maps.google.com
+         2. Search for your business location
+         3. Click "Share" → "Embed a map"
+         4. Copy the <iframe> src URL
+         5. Replace the src="..." in the iframe below
+       ══════════════════════════════════════════════════════ -->
+  <section class="map-section" aria-label="Our Location on Map">
+    <div class="container">
+      <div class="map-wrap">
+
+        <!--
+          ████████████████████████████████████████████████████
+          ADMIN: REPLACE THE src BELOW WITH YOUR ACTUAL MAP URL
+          Example: Get it from Google Maps → Share → Embed a map
+          Current placeholder shows Jashpur
+ city center.
+          ████████████████████████████████████████████████████
+        -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59426.26808064885!2d81.5923893!3d21.2513844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28dda9aaaaab05%3A0x4e6fa39c4a1e8a19!2sJashpur
+%2C%20Chhattisgarh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          width="100%"
+          height="420"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Aditya Traders Location on Google Maps">
+        </iframe>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="logo.png" alt="Aditya Traders" class="logo-img" onerror="this.style.display='none'" />
+            <div class="logo-text-wrap">
+              <span class="logo-name">Aditya Traders</span>
+              <span class="logo-sub">Building Materials</span>
+            </div>
+          </div>
+          <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for quality building materials in Jashpur
+.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_links">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"    data-i18n="nav_home">Home</a></li>
+            <li><a href="about.html"    data-i18n="nav_about">About</a></li>
+            <li><a href="products.html" data-i18n="nav_products">Products</a></li>
+            <li><a href="contact.html"  data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact">Contact Info</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item"><span>📞</span><a href="tel:9300525508">9300525508</a></div>
+            <div class="footer-contact-item"><span>✉️</span><a href="mailto:shekharsingh612@gmail.com">shekharsingh612@gmail.com</a></div>
+            <div class="footer-contact-item"><span>📍</span><span data-i18n="address_text">Aditya Traders, Jashpur
+, CG — 492001</span></div>
+            <div class="footer-contact-item"><span>🕐</span><span data-i18n="hours_text">Mon – Sat: 8:00 AM – 8:00 PM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container"><p data-i18n="footer_copy">© 2024 Aditya Traders. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919300525508" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.85L.057 24l6.304-1.654A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 0 1-5.012-1.374l-.36-.214-3.732.979.997-3.648-.235-.374A9.795 9.795 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+  </a>
+
+  <script src="en.js"></script>
+  <script src="hi.js"></script>
+  <script src="products.js"></script>
+  <script src="language.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
